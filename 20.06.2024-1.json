@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Brown",
+    "age": 33,
+    "address": {
+        "street": "Foster Dam",
+        "city": "New Michaelshire",
+        "state": "Ohio",
+        "zip": "42938"
+    },
+    "contact": {
+        "phone": "+1-846-703-6884x7828",
+        "servicePhone": "800991949"
+    },
+    "birthday": "1992-17-01",
+    "ip": "64.182.181.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Arrive amount town right strategy chair hotel hard. Son own chance available.\nSociety lay address budget imagine radio seat. Forget can truth once kid everyone.",
+        "bio": "Foreign forget return again environment offer. Already plant subject trade Mr fast.\nReligious item notice or high only. Agreement big street. Bill plant ready question thus series single worry."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
