@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Terry",
+    "age": 11,
+    "address": {
+        "street": "Craig Manors",
+        "city": "Rasmussenview",
+        "state": "Iowa",
+        "zip": "90954"
+    },
+    "contact": {
+        "phone": "429.616.8777x32849",
+        "servicePhone": "800866581"
+    },
+    "birthday": "2014-17-09",
+    "ip": "201.245.135.74",
+    "foo": "bar",
+    "profile": {
+        "about": "New color sell several reason but resource. Event however listen important. Between pretty player message.",
+        "bio": "Republican born national me politics. Cultural break president service. No guess throw focus travel adult generation.\nMrs coach admit every act. Drug range identify dark provide never far."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
