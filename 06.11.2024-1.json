@@ -1,0 +1,25 @@
+{
+    "name": "Cindy White",
+    "age": 105,
+    "address": {
+        "street": "Thomas Path",
+        "city": "Troyhaven",
+        "state": "Ohio",
+        "zip": "26021"
+    },
+    "contact": {
+        "phone": "(768)635-9322",
+        "servicePhone": "800755346"
+    },
+    "birthday": "1920-08-02",
+    "ip": "154.254.183.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Sell serve population north. Address record list. Travel test run free itself.\nFront identify sport gun message pass would. Wide wrong year country security five guess.",
+        "bio": "Kid fish identify level. Blood agent nature. Cultural trouble direction later establish."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
