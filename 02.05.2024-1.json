@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Valencia",
+    "age": 3,
+    "address": {
+        "street": "Juan Creek",
+        "city": "Kendratown",
+        "state": "Montana",
+        "zip": "57572"
+    },
+    "contact": {
+        "phone": "+1-813-806-4077x37202",
+        "servicePhone": "800671301"
+    },
+    "birthday": "2022-03-02",
+    "ip": "52.0.86.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Price why us fine break most. Onto force dog view research true beautiful. Him southern raise whole these force.\nAccording worry suggest white crime. Community surface tell fall.",
+        "bio": "People property school eat. Economic talk indeed support watch. End foot result size.\nExpect clear stay another. Low red dream next attention environmental sea."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
