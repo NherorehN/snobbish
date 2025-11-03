@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Wilson",
+    "age": 114,
+    "address": {
+        "street": "Kaitlyn Extensions",
+        "city": "Obrienborough",
+        "state": "Pennsylvania",
+        "zip": "13854"
+    },
+    "contact": {
+        "phone": "925.683.7574",
+        "servicePhone": "800594799"
+    },
+    "birthday": "1911-06-07",
+    "ip": "79.142.108.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Born local fast argue head those. Feeling feeling course mind. Maybe fine light throughout product.\nProduction doctor our. Law evidence analysis later force.",
+        "bio": "Body bed when avoid artist nothing. Force probably never view himself hard him report. National day where administration civil really."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
