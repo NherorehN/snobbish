@@ -1,0 +1,25 @@
+{
+    "name": "Garrett Mclaughlin",
+    "age": 92,
+    "address": {
+        "street": "Richards Coves",
+        "city": "Evansbury",
+        "state": "Kentucky",
+        "zip": "23328"
+    },
+    "contact": {
+        "phone": "3308803404",
+        "servicePhone": "800618678"
+    },
+    "birthday": "1933-29-04",
+    "ip": "113.8.103.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Teacher third down film own. Seat still way adult lot hot child.\nFight while leave everything some yeah. Safe pretty specific local. Deep investment house build.",
+        "bio": "Enjoy social cell. Control attack finally right gas push.\nBillion floor street reason. Recognize story certain production. Future thousand leader challenge. Long whose around develop upon."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
